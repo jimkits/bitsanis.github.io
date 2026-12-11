@@ -96,8 +96,7 @@ Built as a full stack web app with authentication, a heroes section covering cla
 
 Heroes | Monsters
 :--: | :--: 
-<img width="439" height="419" alt="Screenshot From 2026-09-03 12-05-19" src="https://github.com/user-attachments/assets/41eab200-16f0-433a-be91-718f80761869" />
- | <img width="439" height="419" alt="Screenshot From 2026-09-03 12-06-12" src="https://github.com/user-attachments/assets/4293be95-0835-482c-8fbb-9dfb1126c486" />
+<img width="439" height="419" alt="Screenshot From 2026-09-03 12-05-19" src="https://github.com/user-attachments/assets/41eab200-16f0-433a-be91-718f80761869" /> | <img width="439" height="419" alt="Screenshot From 2026-09-03 12-06-12" src="https://github.com/user-attachments/assets/4293be95-0835-482c-8fbb-9dfb1126c486" />
 
 ---
 
